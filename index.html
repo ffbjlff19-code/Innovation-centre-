@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>مركز الابتكار</title>
+<title>مركز تميز الابتكار</title>
 <meta name="claude:search" content="منصة تجريبية مبسطة لمركز ابتكار في هيئة ضريبية حكومية، بالعربية والإنجليزية مع تبديل الاتجاه وتكبير الخط. يختار المستخدم شخصية من الموظف حتى الرئيس، ولا يرى كل منهم إلا أفكار نطاقه حسب القطاع والإدارة والقسم. تمر الفكرة بثلاث مراحل: الاستقبال والتأهيل، ثم الدراسة والتقييم مع لجنة الابتكار، ثم الاعتماد والتصنيف من رئيس اللجنة، مع شهادة رقمية ومؤشرات القطاعات الثلاثة. ألوان رسمية: كحلي وأخضر زمردي وذهبي على خلفيات بيضاء ورمادية فاتحة، مع أشكال بنفسجية خافتة متحركة في الأقسام الكحلية. A bilingual innovation management portal.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -44,7 +44,7 @@ body{margin:0;background:#FAF4E4;color:#1E293B;font-family:"IBM Plex Sans Arabic
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
-<div id="root"><div class="boot"><b>مركز الابتكار</b><span>جارٍ تحميل المنصة… · Loading…</span></div></div>
+<div id="root"><div class="boot"><b>مركز تميز الابتكار</b><span>جارٍ تحميل المنصة… · Loading…</span></div></div>
 <script>(()=>{const T=480,S=40,k=2*Math.PI/T,f=n=>n.toFixed(1);
  // smooth periodic warp: lines stay evenly spaced but ripple like fabric, and the tile repeats seamlessly
  const W=(x,y)=>[x+13*Math.sin(k*y)+6*Math.sin(k*(x+y)),y+13*Math.sin(k*x)+6*Math.cos(k*(x-y))];
@@ -600,12 +600,12 @@ function Cert({i,say}){
  const a=U[i.author];
  const secs=i.merged?[...new Set(i.authors.map(x=>U[x].sec).filter(Boolean))].map(x=>T(SEC[x].n)).join(t('، ',', ')):(a.sec?T(SEC[a.sec].n):'—');
  const rows=[[t('الرقم المرجعي','Reference'),i.ref],[t('عنوان الفكرة','Title'),T(i.title)],i.merged?[t('أصحاب الفكرة (فريق مشترك)','Authors (joint team)'),who(i)]:[t('صاحب الفكرة','Author'),T(a.name)+' — '+T(a.title)],[t('القسم','Section'),secs||'—'],[t('الإدارة','Department'),a.dept?T(DEPS[a.dept].n):'—'],[t('القطاع','Sector'),a.sector?T(SECT[a.sector].n):'—'],[t('الختم الزمني','Timestamp'),fmt(i.at)],[t('بصمة المحتوى','Content fingerprint'),i.fp]];
- const copy=async()=>{try{await navigator.clipboard.writeText([t('شهادة توثيق ملكية فكرية — مركز الابتكار','Intellectual property certificate — Innovation Center'),...rows.map(([l,v])=>l+': '+v)].join('\n'));say(t('نُسخت بيانات الشهادة','Certificate details copied'))}catch(e){say(t('تعذّر النسخ في هذا المتصفح','Copy is not available in this browser'))}};
+ const copy=async()=>{try{await navigator.clipboard.writeText([t('شهادة توثيق ملكية فكرية — مركز تميز الابتكار','Intellectual property certificate — Innovation Excellence Center'),...rows.map(([l,v])=>l+': '+v)].join('\n'));say(t('نُسخت بيانات الشهادة','Certificate details copied'))}catch(e){say(t('تعذّر النسخ في هذا المتصفح','Copy is not available in this browser'))}};
  return html`<div className="mt-2 rounded-xl border-[6px] border-double border-navy bg-white p-[clamp(1.25rem,4vw,2.5rem)] text-center">
   <div className="mx-auto grid size-18 place-items-center rounded-full bg-amber-50 ring-2 ring-gold"><${Logo} s=${46}/></div>
-  <p className="mt-3 text-sm text-slate-600">${t('مركز الابتكار · الهيئة الضريبية','Innovation Center · Tax Authority')}</p>
+  <p className="mt-3 text-sm text-slate-600">${t('مركز تميز الابتكار · الهيئة الضريبية','Innovation Excellence Center · Tax Authority')}</p>
   <h3 className="mt-2 text-[clamp(1.375rem,3vw,1.75rem)] font-semibold text-navy">${i.merged?t('شهادة توثيق ملكية فكرية مشتركة','Joint intellectual property certificate'):t('شهادة توثيق ملكية فكرية رقمية','Digital intellectual property certificate')}</h3>
-  <p className="mx-auto mt-2 max-w-[36em] text-[0.9375rem] text-slate-600">${t('تُثبت هذه الشهادة أن الفكرة الموضحة أدناه قُدّمت عبر منصة مركز الابتكار، وأنها مسجّلة باسم صاحبها بالتاريخ والوقت المذكورين.','This certifies that the idea below was submitted through the Innovation Center and is recorded under its author at the date and time shown.')}</p>
+  <p className="mx-auto mt-2 max-w-[36em] text-[0.9375rem] text-slate-600">${t('تُثبت هذه الشهادة أن الفكرة الموضحة أدناه قُدّمت عبر منصة مركز تميز الابتكار، وأنها مسجّلة باسم صاحبها بالتاريخ والوقت المذكورين.','This certifies that the idea below was submitted through the Innovation Excellence Center and is recorded under its author at the date and time shown.')}</p>
   <dl className="mt-5 grid grid-cols-[auto_minmax(0,1fr)] gap-x-5 gap-y-2 border-t border-slate-200 pt-4 text-start">${rows.map(([l,v],k)=>html`<${Frag} key=${l}><dt className="text-sm text-slate-600">${l}</dt><dd className="font-semibold text-navy"><bdi dir=${k===0||k===7?'ltr':'auto'} className=${k===7?'font-mono':''}>${v}</bdi></dd><//>`)}</dl>
   <button className=${C.btn+' '+C.bO+' mt-5'} onClick=${copy}><${Ic} n="Copy"/>${t('نسخ بيانات الشهادة','Copy certificate details')}</button>
  </div>`;
@@ -661,7 +661,8 @@ function Home({S,me,V,act,open,cert,goto}){
   <section className="relative isolate overflow-hidden bg-sky-light px-[max(5vw,1rem)] py-[clamp(2.25rem,5vw,4.5rem)] text-navy"><${Deco} dark=${true}/><div className="relative mx-auto grid max-w-[77.5rem] items-end gap-10 md:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)]">
    <div>
     <p className="text-[0.9375rem] font-medium text-amber-800">${t('منصة الابتكار المؤسسي في الهيئة الضريبية','The Tax Authority’s institutional innovation platform')}</p>
-    <h1 className="mt-2 text-[clamp(2.375rem,5.4vw,3.25rem)] font-light leading-[1.05]">${t('مركز الابتكار','Innovation Center')}</h1>
+    <h1 className="mt-2 text-[clamp(2.375rem,5.4vw,3.25rem)] font-light leading-[1.05]">${t('مركز تميز الابتكار','Innovation Excellence Center')}</h1>
+    <p className="mt-3 text-[clamp(1.25rem,2.6vw,1.625rem)] font-medium text-[#8A1538]">${t('مصدر الريادة المؤسسية','Source of Institutional Leadership')}</p>
     <p className="mt-4 max-w-[34em] text-lg text-slate-700">${t('من فكرة يطرحها أي منسوب في الهيئة إلى حلّ مطبّق يخدم المكلفين، عبر مسار واضح وتقييم قائم على الأدلة.','From an idea anyone at the Authority can raise to a working solution for taxpayers, through one clear path and evidence-based evaluation.')}</p>
     <div className="mt-6 flex flex-wrap gap-3"><button className=${C.btn+' '+C.bP} onClick=${()=>go('submit')}><${Ic} n="Lightbulb"/>${t('قدّم فكرتك','Submit an idea')}</button><button className=${C.btn+' border-navy/30 bg-white/40 text-navy hover:bg-white/70'} onClick=${()=>go('track')}>${t('تتبّع فكرة','Track an idea')}</button></div>
     <p className="mt-5 text-sm text-slate-600">${t('الأسماء والأفكار والفعاليات في هذه النسخة أمثلة تجريبية.','Names, ideas and events in this version are sample data.')}</p>
@@ -1219,7 +1220,7 @@ function Header({S,me,view,cur,goto,act,open}){
   </div></div>
   <nav className="relative border-b border-slate-200 bg-ivory" aria-label=${t('التنقل الرئيسي','Main navigation')}>
    <div className="flex flex-wrap items-center gap-x-2 gap-y-1 px-[max(5vw,1rem)] py-2 md:gap-x-6">
-    <a className="flex items-center gap-2.5 text-navy no-underline" href="#home"><${Logo}/><span className="hidden sm:block"><b className="block text-lg font-semibold leading-tight">${t('مركز الابتكار','Innovation Center')}</b><small className="text-sm text-slate-600">${t('الهيئة الضريبية','Tax Authority')}</small></span></a>
+    <a className="flex items-center gap-2.5 text-navy no-underline" href="#home"><${Logo}/><span className="hidden sm:block"><b className="block text-lg font-semibold leading-tight">${t('مركز تميز الابتكار','Innovation Excellence Center')}</b><small className="text-sm text-slate-600">${t('مصدر الريادة المؤسسية','Source of Institutional Leadership')}</small></span></a>
     <div className="flex gap-1">
      <div className="relative max-sm:static" data-hm>
       <button className=${navCls(['home','about','guide'].includes(view))} aria-haspopup="true" aria-expanded=${menu} onClick=${()=>setMenu(!menu)}>${t('الرئيسية','Home')} <${Ic} n="ChevronDown" c=${'transition '+(menu?'rotate-180':'')}/></button>
@@ -1273,7 +1274,7 @@ function App({init}){
    ${view==='profile'?html`<${Profile} key=${me.id} ...${P}/>`:null}
    ${view==='workspace'?html`<${Workspace} key=${me.id} ...${P}/>`:null}
   </main>
-  <footer className="relative isolate overflow-hidden border-t border-sky-mid bg-sky-light px-[max(5vw,1rem)] py-8 text-navy"><${Deco} lite=${true}/><div className=${C.in+' relative flex flex-wrap items-center justify-between gap-x-8 gap-y-3'}><a className="flex items-center gap-2.5 text-navy no-underline" href="#home"><${Logo}/><span><b className="block text-lg font-semibold leading-tight">${t('مركز الابتكار','Innovation Center')}</b><small className="text-sm text-slate-600">${t('نسخة تجريبية تفاعلية','Interactive prototype')}</small></span></a><p className="text-sm text-slate-600">${t('جميع الأسماء والأفكار والفعاليات بيانات تجريبية، وتُحفظ في هذا المتصفح فقط.','All names, ideas and events are sample data, saved in this browser only.')}</p></div></footer>
+  <footer className="relative isolate overflow-hidden border-t border-sky-mid bg-sky-light px-[max(5vw,1rem)] py-8 text-navy"><${Deco} lite=${true}/><div className=${C.in+' relative flex flex-wrap items-center justify-between gap-x-8 gap-y-3'}><a className="flex items-center gap-2.5 text-navy no-underline" href="#home"><${Logo}/><span><b className="block text-lg font-semibold leading-tight">${t('مركز تميز الابتكار','Innovation Excellence Center')}</b><small className="text-sm text-slate-600">${t('مصدر الريادة المؤسسية','Source of Institutional Leadership')}</small></span></a><p className="text-sm text-slate-600">${t('جميع الأسماء والأفكار والفعاليات بيانات تجريبية، وتُحفظ في هذا المتصفح فقط.','All names, ideas and events are sample data, saved in this browser only.')}</p></div></footer>
   ${show?html`<${Modal} key=${modal.t+mi.id} onClose=${()=>setModal(null)} label=${modal.t==='cert'?t('الشهادة الرقمية','Digital certificate'):t('تفاصيل الفكرة','Idea details')}>${modal.t==='cert'?html`<${Cert} i=${mi} say=${say}/>`:html`<${Detail} i=${mi} me=${me} act=${act} cert=${cert} open=${open}/>`}<//>`:null}
   ${toast?html`<div className="fixed inset-x-0 bottom-5 z-[60] mx-auto w-max max-w-[calc(100%-2rem)] rounded-2xl bg-navy px-5 py-3 font-medium text-white shadow-2xl" role="status">${toast}</div>`:null}
  <//>`;
